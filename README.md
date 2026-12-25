@@ -38,6 +38,13 @@ After Alice sends her qubit to Bob, Bob applies CX and Hadamard gates to decode 
 - Google Colab
 - Quantum Circuit Simulation
 
+The complete project implementation, including quantum circuit creation, message encoding, decoding, and simulation results, is available on Google Colab.
+
+ **[Open Superdense Coding Project in Google Colab](https://colab.research.google.com/drive/12UpT_2RgkQgGNrCdU2A1mGRG8YPh8Z37?usp=sharing)**
+
+You can access the notebook to view and execute the Python code and explore the Superdense Coding Protocol using Qiskit.
+
+
 ## Results
 
 All four possible two-bit messages (00, 01, 10, and 11) were tested using 1024 simulation shots per message. The ideal simulator successfully reproduced the corresponding input messages with deterministic measurement outcomes.
